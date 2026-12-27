@@ -15,12 +15,13 @@
   <script type="py" terminal worker>
     import code
 
-    #name = input("Enter your name: ")
-    #print(f"Welcome, {name}! Starting interactive shell...")
-    
-    print("Starting")
-    # Kicks off an interactive Python REPL inside the terminal window
-    code.interact()
+    console = code.InteractiveConsole()
+
+    async def run_console():
+        while True:
+            # 'await' turns the PyodideFuture into a plain str
+            line = await my_async_input(">>> ") 
+            console.push(line)
   </script>
 
 </body>

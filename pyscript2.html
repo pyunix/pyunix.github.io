@@ -3,15 +3,21 @@
   <head>
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width,initial-scale=1" />
-      <title>PYunix 20261227.1807</title>
-      <script src="https://unpkg.com"></script>
+      <title>PYunix 20261227.1809</title>
       <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
       <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
   </head>
   <body>
     <script type="py" terminal worker>
 import code
-code.interact()
+console = code.InteractiveConsole()
+while True:
+    try:
+        line = await input(">>> ")
+        while console.push(line):
+            line = await input("... ")
+    except EOFError:
+        break
     </script>
   </body>
 </html>

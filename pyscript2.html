@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PyScript Terminal</title>
+  <!-- link rel="stylesheet" href="https://pyscript.net"-->
+  <!-- script type="module" src="https://pyscript.net"-->
+  <!-- /script-->
+  <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+  <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+</head>
+<body>
+
+  <!-- Spawns an XTerm.js terminal widget directly in the DOM -->
+  <script type="py" terminal worker>
+    import code
+
+    #name = input("Enter your name: ")
+    #print(f"Welcome, {name}! Starting interactive shell...")
+    
+    print("Starting")
+    # Kicks off an interactive Python REPL inside the terminal window
+    code.interact()
+  </script>
+
+</body>
+</html>

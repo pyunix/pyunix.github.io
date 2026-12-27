@@ -3,17 +3,12 @@
   <head>
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width,initial-scale=1" />
-      <title>PYunix 20261227.1705</title>
+      <title>PYunix 20261227.1715</title>
       <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
       <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
   </head>
   <body>
-    <py-config>
-		  packages = ["pyodide-http", "pip", "ssl", "urllib3", "requests"]
-		  terminal = true
-  	</py-config>
-    
-    <script type="mpy" terminal worker>
+    <script type="mpy" config='{"packages":["micropip", "requests"]}' terminal worker>
 import code
 import os
 #from pyodide.http import open_url

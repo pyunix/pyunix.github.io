@@ -1,31 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PyScript Python REPL</title>
-
-  <!-- Load PyScript CSS and JS -->
-  <link rel="stylesheet" href="https://pyscript.net/releases/2024.11.1/core.css" />
-  <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
-
-  <style>
-    body {
-      margin: 0;
-      padding: 1rem;
-      background: #1e1e1e;
-      color: #fff;
-      font-family: system-ui, sans-serif;
-    }
-  </style>
-</head>
-<body>
-  <h2>PyScript Python REPL</h2>
-
-  <!-- The 'terminal' attribute mounts an interactive Xterm.js terminal -->
-  <script type="py" terminal worker>
-    import code
-    code.interact()
-  </script>
-</body>
+<html>
+  <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>PYunix on PyScript</title>
+      <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+      <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+  </head>
+  <body>
+    <!-- Spawns an XTerm.js terminal widget directly in the DOM -->
+    <script type="py" terminal worker>
+import code
+#import os
+#from pyodide.http import open_url
+#
+#def wget(url,fname):
+#    PUOut = open_url(url)
+#    with open(fname, 'w') as f:
+#        f.write(PUOut.read())
+#
+#def cat(fname):
+#    with open(fname, 'r') as f:
+#        print(f.read())
+#
+#def run(thiscmd):
+#    exec(open(thiscmd).read())
+#
+#def mkdir(newpath):
+#    os.mkdir(newpath)
+#
+#def ls():
+#    for i in os.listdir():
+#        display(i)
+#
+#def pwd():
+#    display(os.getcwd())
+#
+#def cd(thispath):
+#    os.chdir(thispath)
+#    
+print("Starting REPL")
+#code.interact()
+    </script>
+  </body>
 </html>

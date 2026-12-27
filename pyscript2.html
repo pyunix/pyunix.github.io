@@ -12,10 +12,10 @@
 <body>
 
   <!-- Spawns an XTerm.js terminal widget directly in the DOM -->
-  <script type="py" terminal>
-  print("Starting")
-  my_input = input("Enter something ")
-  print("my_input: ",my_input)
+  <script type="mpy" terminal worker>
+    import code
+    print("Starting REPL")
+    code.interact()
   </script>
 
 </body>

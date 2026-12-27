@@ -18,29 +18,29 @@
     from pyodide.http import open_url
     
     def wget(url,fname):
-      PUOut = open_url(url)
-      with open(fname, 'w') as f:
-        f.write(PUOut.read())
+        PUOut = open_url(url)
+        with open(fname, 'w') as f:
+            f.write(PUOut.read())
 
     def cat(fname):
-      with open(fname, 'r') as f:
-        print(f.read())
+        with open(fname, 'r') as f:
+            print(f.read())
 			
     def run(thiscmd):
-      exec(open(thiscmd).read())
+        exec(open(thiscmd).read())
 
     def mkdir(newpath):
-      os.mkdir(newpath)
+        os.mkdir(newpath)
 			
     def ls():
-      for i in os.listdir():
-        display(i)
+        for i in os.listdir():
+            display(i)
 			
     def pwd():
-      display(os.getcwd())
+        display(os.getcwd())
 		
     def cd(thispath):
-      os.chdir(thispath)
+        os.chdir(thispath)
     
     print("Starting REPL")
     code.interact()
